@@ -1,1 +1,25 @@
-This will later be a more comprehensive README
+The repository contains 2 cpp files. Both should compile on any standard compiler.
+
+Usage from the command line is:
+
+Representability-even-GH a bcde xxx
+
+Representability-All-GH a bcde xxx
+
+a is the size of delta-matroids. For the even case 1<= a <= 6 and for the general case 1 <= a <= 4.
+bcde is a string where each character denotes the size of a finite field with at most 9 elements. 
+xxx is either Skew or Symmetric
+
+The code checks whether each delta-matroid is representable over some field in the string 'bcde'. 
+For each example it checks the fields in the order bcde and once it finds a representation it doesn't check for representations over other fields.
+This is useful for finding minimal sets of fields over which as many delta-matroids are representable as possible.
+
+The .txt files should be placed in the same folder as the .exe files. Each file contains a description of either 
+
+1) all connected delta-matroids with a fixed number of elements up to twists.
+2) all even connected delta-matroids with a fixed number of elements up to twists.
+
+In both cases each delta-matroid is described by a single integer N. Its binary expansion is a characteristic vector for feasible sets. Assume that the element set is 
+{0,1,...,n-1}. Then the feasibility of F is indicated by the value of N & 2^{ \sum_{k in F} 2^k }. In particular, the empty-set is feasible if and only if N is odd.  
+
+All files are made available with a CCBY copyright licence. Please acknowledge me, Steven Noble (University of Leeds), when using them.
